@@ -1,0 +1,22 @@
+# AWS credentials
+.aws/
+credentials
+config
+
+# Kubernetes credentials
+.kube/
+kubeconfig
+
+# SSH private keys
+*.pem
+*.key
+
+# Environment variables
+.env
+
+# Terraform files
+*.tfstate
+*.tfstate.backup
+
+# Logs
+*.log
